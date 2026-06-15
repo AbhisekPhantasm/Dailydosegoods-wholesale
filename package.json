@@ -1,0 +1,19 @@
+{
+  "name": "dailydose-automation",
+  "version": "1.0.0",
+  "description": "Daily Dose Goods automation test suite",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "@types/node": "^25.7.0",
+    "allure-commandline": "^2.40.0",
+    "allure-playwright": "^3.8.0",
+    "typescript": "latest"
+  },
+  "dependencies": {
+    "allure": "^3.8.1"
+  }
+}
